@@ -1,0 +1,135 @@
+{
+  "profile": {
+    "name": "Gopi Krishna Duddi",
+    "username": "gopikrishnaduddi",
+    "github_url": "https://github.com/gopikrishnaduddi",
+    "brand": "GopiVerse",
+    "tagline": "Where Code Meets Creativity",
+    "roles": ["Full-Stack Developer", "Creative 3D Web Developer"],
+    "location": "Bengaluru, India",
+    "info_rows": [
+      {"icon": "pin", "text": "Bengaluru, India"},
+      {"icon": "cap", "text": "Amrita School of Engineering | 2019–2023"},
+      {"icon": "chart", "text": "IIT Guwahati | Data Science | 2025–2026"},
+      {"icon": "spark", "text": "Exploring creative web engineering and AI"}
+    ],
+    "orbit": ["react", "threedotjs", "python", "javascript", "typescript", "nextdotjs", "github", "docker"]
+  },
+
+  "chat": {
+    "status": "online · usually replies in a commit",
+    "messages": [
+      {"q": "Who are you?", "a": "I'm Gopi, a Full-Stack Developer and Creative 3D Web Developer building experiences where code meets creativity."},
+      {"q": "What do you love building?", "a": "Immersive 3D websites, interactive stadium experiences, and modern full-stack applications."},
+      {"q": "What's GopiVerse?", "a": "My creative engineering space for transforming complex ideas into interactive digital experiences."},
+      {"q": "What are you exploring next?", "a": "Advanced WebGL, scalable systems, generative AI, and intelligent applications."}
+    ]
+  },
+
+  "stack": [
+    {"title": "Frontend & Creative 3D", "direction": 1, "color": "tangerine",
+     "items": [["html5","HTML5"],["css","CSS3"],["javascript","JavaScript"],["typescript","TypeScript"],["react","React"],["nextdotjs","Next.js"],["threedotjs","Three.js"],["r3f","React Three Fiber"],["gsap","GSAP"],["tailwindcss","Tailwind CSS"],["vite","Vite"],["figma","Figma"]]},
+    {"title": "Backend, Data & AI", "direction": -1, "color": "sage",
+     "items": [["python","Python"],["fastapi","FastAPI"],["nodedotjs","Node.js"],["express","Express.js"],["postgresql","PostgreSQL"],["mongodb","MongoDB"],["redis","Redis"],["numpy","NumPy"],["pandas","Pandas"],["scikitlearn","Scikit-learn"],["pytorch","PyTorch"],["langchain","LangChain"]]},
+    {"title": "Cloud & Developer Tools", "direction": 1, "color": "butter",
+     "items": [["aws","AWS"],["googlecloud","Google Cloud"],["docker","Docker"],["kubernetes","Kubernetes"],["git","Git"],["github","GitHub"],["githubactions","GitHub Actions"],["vercel","Vercel"],["linux","Linux"],["vscode","Visual Studio Code"],["postman","Postman"],["jupyter","Jupyter"]]}
+  ],
+
+  "creative": [
+    {"key": "immersive", "letter": "A", "title": "Immersive 3D Experiences", "color": "tangerine", "illustration": "worlds", "watermark": "threedotjs",
+     "description": "Building interactive 3D worlds and experiences that bring digital ideas to life.",
+     "tech": [["threedotjs","Three.js"],["r3f","React Three Fiber"],["webgl","WebGL"]]},
+    {"key": "product", "letter": "B", "title": "Interactive Product Design", "color": "blush", "illustration": "panels", "watermark": "figma",
+     "description": "Transforming traditional user interfaces into immersive and engaging digital products.",
+     "tech": [["react","React"],["gsap","GSAP"],["figma","Figma"]]},
+    {"key": "fullstack", "letter": "C", "title": "Full-Stack Engineering", "color": "sage", "illustration": "servers", "watermark": "fastapi",
+     "description": "Engineering modern applications with clean architecture and scalable backend systems.",
+     "tech": [["python","Python"],["fastapi","FastAPI"],["nodedotjs","Node.js"],["postgresql","PostgreSQL"]]},
+    {"key": "data-ai", "letter": "D", "title": "Data Science & AI", "color": "butter", "illustration": "network", "watermark": "pytorch",
+     "description": "Exploring intelligent systems, data-driven insights and generative AI applications.",
+     "tech": [["python","Python"],["pandas","Pandas"],["scikitlearn","Scikit-learn"],["pytorch","PyTorch"]]}
+  ],
+
+  "projects": [
+    {"key": "chinnaswamy", "number": "01", "name": "M. Chinnaswamy Stadium", "category": "GopiVerse / Sports Technology", "color": "tangerine", "illustration": "stadium",
+     "description": "An immersive 3D stadium booking experience with 38,016 individually selectable seats and live seat-view previews.",
+     "tech": ["react", "r3f", "threedotjs", "gsap", "zustand"],
+     "url": "https://gopistadium.vercel.app/", "repo": null},
+    {"key": "roland-garros", "number": "02", "name": "Roland-Garros", "category": "GopiVerse / Sports Technology", "color": "blush", "illustration": "tennis",
+     "description": "An interactive 3D tennis stadium with 14,492 bookable seats, a retractable roof and immersive seat-view previews.",
+     "tech": ["react", "r3f", "threedotjs", "gsap"],
+     "url": "https://roland-garros-jade.vercel.app/", "repo": null},
+    {"key": "gopiselect", "number": "03", "name": "GopiSelect", "category": "Interactive Product Experience", "color": "sage", "illustration": "product",
+     "description": "A modern interactive product discovery and shopping experience.",
+     "tech": "detect",
+     "url": "https://gopiselect.vercel.app/", "repo": "gopikrishnaduddi/gopiselect"},
+    {"key": "sri-bhanu", "number": "04", "name": "Sri Bhanu Motor Driving School", "category": "Creative Business Website", "color": "butter", "illustration": "car",
+     "description": "An immersive driving school website combining modern design with interactive 3D storytelling.",
+     "tech": ["react", "threedotjs", "r3f", "gsap"],
+     "url": "https://vivek-three-liard.vercel.app/", "repo": null}
+  ],
+
+  "detect_tech_map": {
+    "_about": "Maps detected repository languages and topics to icon keys. Only matches found in repository metadata are shown.",
+    "languages": {"TypeScript": "typescript", "JavaScript": "javascript", "Python": "python", "HTML": "html5", "CSS": "css"},
+    "packages": {"react": "react", "next": "nextdotjs", "three": "threedotjs", "@react-three/fiber": "r3f", "gsap": "gsap",
+                 "tailwindcss": "tailwindcss", "vite": "vite", "zustand": "zustand", "express": "express", "typescript": "typescript"},
+    "topics": {"react": "react", "reactjs": "react", "nextjs": "nextdotjs", "threejs": "threedotjs", "three-js": "threedotjs", "gsap": "gsap",
+               "tailwindcss": "tailwindcss", "tailwind": "tailwindcss", "vite": "vite", "nodejs": "nodedotjs", "express": "express",
+               "mongodb": "mongodb", "postgresql": "postgresql", "fastapi": "fastapi", "react-three-fiber": "r3f", "zustand": "zustand"}
+  },
+
+  "contacts": [
+    {"key": "github", "label": "GitHub", "handle": "@gopikrishnaduddi", "url": "https://github.com/gopikrishnaduddi", "icon": "github", "accent": "tangerine"},
+    {"key": "linkedin", "label": "LinkedIn", "handle": "in/gopududdi", "url": "https://www.linkedin.com/in/gopududdi", "icon": "linkedin", "accent": "blush"},
+    {"key": "email", "label": "Email", "handle": "gopikrishnaduddi123@gmail.com", "url": "mailto:gopikrishnaduddi123@gmail.com", "icon": "mail", "accent": "sage"},
+    {"key": "portfolio", "label": "Portfolio", "handle": "3d-cartoon-portfolio.vercel.app", "url": "https://3d-cartoon-portfolio.vercel.app/", "icon": "globe", "accent": "butter"}
+  ],
+
+  "footer": {
+    "prompt": "gopi@gopiverse:~$",
+    "message": "Thanks for stopping by — let's build something that scales.",
+    "wordmark": "GOPIVERSE",
+    "tagline": "WHERE CODE MEETS CREATIVITY"
+  },
+
+  "languages": {
+    "_about": "Bytes per language summed over the user's own, non-fork repositories that GitHub returns for the token. Languages listed in 'exclude' are removed before percentages are computed and the card says so.",
+    "exclude": [],
+    "max_slices": 6,
+    "min_percent": 1.5
+  },
+
+  "rank": {
+    "_about": "Custom GopiVerse activity rank. NOT an official GitHub rank. score = 100 * sum(weight * min(1, ln(1+value) / ln(1+target))). Grades are assigned from the highest threshold the score reaches.",
+    "metrics": {
+      "commits":         {"weight": 0.30, "target": 1000, "label": "Commits (last 12 months)"},
+      "pull_requests":   {"weight": 0.20, "target": 100,  "label": "Pull requests (all time)"},
+      "issues":          {"weight": 0.10, "target": 50,   "label": "Issues (all time)"},
+      "stars":           {"weight": 0.20, "target": 200,  "label": "Stars received"},
+      "contributed_to":  {"weight": 0.10, "target": 25,   "label": "Repositories contributed to"},
+      "followers":       {"weight": 0.10, "target": 100,  "label": "Followers"}
+    },
+    "grades": [["S", 85], ["A+", 70], ["A", 55], ["A-", 40], ["B+", 25], ["B", 0]]
+  },
+
+  "trophies": {
+    "_about": "Custom GopiVerse trophies, not official GitHub awards. A tier is earned when the value is greater than or equal to its threshold.",
+    "categories": [
+      {"key": "commits",       "title": "Commits",       "unit": "all-time commit contributions", "bronze": 100, "silver": 500, "gold": 1000},
+      {"key": "stars",         "title": "Stars",         "unit": "stars received",                "bronze": 10,  "silver": 50,  "gold": 200},
+      {"key": "pull_requests", "title": "Pull Requests", "unit": "pull requests opened",          "bronze": 10,  "silver": 50,  "gold": 200},
+      {"key": "repositories",  "title": "Repositories",  "unit": "public repositories",           "bronze": 10,  "silver": 25,  "gold": 50},
+      {"key": "followers",     "title": "Followers",     "unit": "followers",                     "bronze": 10,  "silver": 50,  "gold": 200},
+      {"key": "issues",        "title": "Issues",        "unit": "issues opened",                 "bronze": 5,   "silver": 25,  "gold": 100},
+      {"key": "years",         "title": "Years on GitHub", "unit": "full years since joining",    "bronze": 1,   "silver": 3,   "gold": 5}
+    ]
+  },
+
+  "network": {
+    "user_agent": "GopiVerse-profile-renderer/1.0 (+https://github.com/gopikrishnaduddi/gopikrishnaduddi)",
+    "timeout_seconds": 20,
+    "retries": 2,
+    "pause_seconds": 0.4
+  }
+}
